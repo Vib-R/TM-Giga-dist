@@ -1,0 +1,47 @@
+{
+  "app": "4.9",
+  "number": 1,
+  "date": "2026-11-15",
+  "notes": "Növényzet-figyelők hatáslapként (bárki / a többiek / csak én)",
+  "effectsAdd": [
+    {
+      "Id": "watch_greenery_any",
+      "Name": "Növényzet-figyelő (bárki)",
+      "English": "Greenery watcher",
+      "Exp": "Figyelő",
+      "Card": "Figyelő: jelez, amikor bárki (te is) Növényzetlapkát rak le — ahhoz a kártyádhoz, amelyiknek ez kell.",
+      "Does": "Bárki Növényzeténél emlékeztet.",
+      "When": "Tile",
+      "Who": "Anyone",
+      "What": "greenery",
+      "Reward": "Növényzetlapka került le — nézd meg, mit ad érte a kártyád!",
+      "Collect": false
+    },
+    {
+      "Id": "watch_greenery_others",
+      "Name": "Növényzet-figyelő (a többiek)",
+      "English": "Greenery watcher",
+      "Exp": "Figyelő",
+      "Card": "Figyelő: jelez, amikor egy másik játékos Növényzetlapkát rak le — ahhoz a kártyádhoz, amelyiknek ez kell.",
+      "Does": "A többiek Növényzeténél emlékeztet.",
+      "When": "Tile",
+      "Who": "Opponent",
+      "What": "greenery",
+      "Reward": "Egy másik játékos Növényzetlapkát rakott le — nézd meg, mit ad érte a kártyád!",
+      "Collect": false
+    },
+    {
+      "Id": "watch_greenery_self",
+      "Name": "Növényzet-figyelő (csak én)",
+      "English": "Greenery watcher",
+      "Exp": "Figyelő",
+      "Card": "Figyelő: jelez, amikor te raksz le Növényzetlapkát — ahhoz a kártyádhoz, amelyiknek ez kell.",
+      "Does": "A saját Növényzetednél emlékeztet.",
+      "When": "Tile",
+      "Who": "Self",
+      "What": "greenery",
+      "Reward": "Növényzetlapkát raktál le — nézd meg, mit ad érte a kártyád!",
+      "Collect": false
+    }
+  ]
+}
