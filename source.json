@@ -13,12 +13,20 @@
       "tintColor": "1B7F3B",
       "category": "games",
       "screenshotURLs": [],
-      "version": "4.9",
-      "versionDate": "2026-11-14",
-      "versionDescription": "ÚJDONSÁGOK\n• Félbehagyott játékok: az „Új játék” előtt a TV elteszi a futó játékot, és később a fogaskerék-menüből (vagy a lobbiból) folytatható vagy törölhető.\n• Frissítés: a TV csak induláskor és a „Frissítés keresése” gombra keres frissítést; a gomb után a telefonok is megnézik, van-e új verziójuk.\n\nJAVÍTÁSOK\n• TV: ha a gyors újraindításkor a hálózat még foglalt, a TV újrapróbálja, és kiírja, mi a gond.\n• TV: 7–8 játékosnál is minden játékos neve és pontja látszik a felső sávban.\n• Félbehagyott játék folytatásakor nincs nyitóvideó.\n• A Végeredmény és az Ikonjaim széles telefonon is görgetés nélkül kifér.\n• Az ikonoknál a „Bármely bolygó” új neve „Wild bolygó”.\n• TV: a „Kódjavítás kész” gomb nem takarja az eseményt, az admin-ablak a QR-panel fölött marad, a végeredmény alatt nem terheli a gépet.\n• Kisebb javítások: Előző játékaim ablak, jutalom-jelző az Ikonjaimban, QR-kód portja.\n\nFONTOS: a TV-t (Windows host) és a telefonokat is frissítsd 4.9-re.",
-      "downloadURL": "https://github.com/Vib-R/TM-Giga-dist/releases/download/v4.9/TMGiga-Phone.ipa",
-      "size": 379350404,
+      "version": "5.0",
+      "versionDate": "2026-12-10",
+      "versionDescription": "ÚJDONSÁGOK\n• Lapképek: minden lap képe látszik a kártyaválasztóban, a Kezdésben és a TV-n — a GIGA-lapok és a beszkennelt hivatalos lapok is.\n• Kezdés: a cégek és a kezdetek kiválasztása az 1. kör előtt, a lapok képével (visszavonható); a TV bemutatja a cégeket.\n• Kártyakeresés névvel, angol névvel és kóddal (rövid alakkal is), „Most járna” előnézettel.\n• Ikonjaim: a kártyákból jött és a kézzel felvitt ikonok külön számolódnak; Hatásaim nézet.\n• TV: ünneplések (paraméter-maximum, utolsó generáció, mérföldkő és díj, a győztesnek konfetti), hangok, a játék végén visszajátszás generációról generációra.\n• Eredményhirdetés dobogóval, generációs összefoglaló és statisztika, rekordok, gondolkodási idő.\n• Új főmenü a terraformált Marssal, olvashatóbb betűk, rövid bevezető az első játék elején, bemutató mód.\n• Táblák gomb: felcsúszó bolygó-gombok a Mars, a Hold és a Vénusz között.\n• Javítócsomag: a TV közleményt küldhet és frissítést kérhet; a lapok, nevek, képek és szabályok is javíthatók az app újratelepítése nélkül.\n\nJAVÍTÁSOK\n• A lapok nevei a nyomtatott magyar lapok szerint (pl. Sztenderdizálási folyamatok, A Vénusz állatai, Erőművek).\n• A nem meglévő promólapok kikerültek a kártyaválasztóból.\n• A Visszavonás ablaka a hosszú leírásnál is kifér.\n• Kapuállomás a kézből a Mars-szél gyűrűjére, kép nélküli mérföldkő és díj ikonja, TV generációszám, kivágásos telefonok.\n• Hálózati és sok kisebb szöveg- és elrendezés-javítás.\n\nFONTOS: a TV-t (Windows host) és a telefonokat is frissítsd 5.0-ra.",
+      "downloadURL": "https://github.com/Vib-R/TM-Giga-dist/releases/download/v5.0/TMGiga-Phone.ipa",
+      "size": 444951663,
       "versions": [
+        {
+          "version": "5.0",
+          "date": "2026-12-10",
+          "localizedDescription": "ÚJDONSÁGOK\n• Lapképek: minden lap képe látszik a kártyaválasztóban, a Kezdésben és a TV-n — a GIGA-lapok és a beszkennelt hivatalos lapok is.\n• Kezdés: a cégek és a kezdetek kiválasztása az 1. kör előtt, a lapok képével (visszavonható); a TV bemutatja a cégeket.\n• Kártyakeresés névvel, angol névvel és kóddal (rövid alakkal is), „Most járna” előnézettel.\n• Ikonjaim: a kártyákból jött és a kézzel felvitt ikonok külön számolódnak; Hatásaim nézet.\n• TV: ünneplések (paraméter-maximum, utolsó generáció, mérföldkő és díj, a győztesnek konfetti), hangok, a játék végén visszajátszás generációról generációra.\n• Eredményhirdetés dobogóval, generációs összefoglaló és statisztika, rekordok, gondolkodási idő.\n• Új főmenü a terraformált Marssal, olvashatóbb betűk, rövid bevezető az első játék elején, bemutató mód.\n• Táblák gomb: felcsúszó bolygó-gombok a Mars, a Hold és a Vénusz között.\n• Javítócsomag: a TV közleményt küldhet és frissítést kérhet; a lapok, nevek, képek és szabályok is javíthatók az app újratelepítése nélkül.\n\nJAVÍTÁSOK\n• A lapok nevei a nyomtatott magyar lapok szerint (pl. Sztenderdizálási folyamatok, A Vénusz állatai, Erőművek).\n• A nem meglévő promólapok kikerültek a kártyaválasztóból.\n• A Visszavonás ablaka a hosszú leírásnál is kifér.\n• Kapuállomás a kézből a Mars-szél gyűrűjére, kép nélküli mérföldkő és díj ikonja, TV generációszám, kivágásos telefonok.\n• Hálózati és sok kisebb szöveg- és elrendezés-javítás.\n\nFONTOS: a TV-t (Windows host) és a telefonokat is frissítsd 5.0-ra.",
+          "downloadURL": "https://github.com/Vib-R/TM-Giga-dist/releases/download/v5.0/TMGiga-Phone.ipa",
+          "size": 444951663,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "4.9",
           "date": "2026-11-14",
